@@ -443,3 +443,38 @@ footer {
         padding: 22px;
     }
 }
+/* Resume Section */
+.resume-section {
+    text-align: center;
+}
+
+.resume-content {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #16213e;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.resume-content h3 {
+    color: #00d4ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.resume-content p {
+    color: #ffffff;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.resume-content .btn {
+    display: inline-block;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.resume-content .btn:hover {
+    transform: translateY(-5px);
+}
